@@ -20,7 +20,7 @@ export const site = {
 
 export const hero = {
   name: 'Jessica Wild Child',
-  title: 'world-builder',
+  title: '₊⊹ WORLD-BUILDER ⊹₊',
   role: 'multidisciplinary artist & creative director',
   standfirst:
     'Exploring the intersection of art, technology and AI.',
@@ -47,7 +47,14 @@ export const credentials = {
     },
     {
       label: 'Notable achievements',
-      items: ['BNB Hackathon winner — CoinMarketCap & Atlas track', '100+ commissioned works delivered', 'First Class BA (Hons) Fine Art'],
+      items: ['BNB Hackathon winner — CoinMarketCap & Atlas track', '100+ commissioned works delivered'],
+    },
+    {
+      label: 'Education',
+      items: [
+        'First Class BA (Hons) Fine Art, Loughborough University',
+        'Outstanding Student Award, School of the Arts, English and Drama',
+      ],
     },
     {
       label: 'Exhibited',
@@ -95,6 +102,12 @@ export const disciplines = [
     line: 'Websites and interfaces, designed and built.',
     items: ['Website design & build', 'Interface design', 'Product UI', 'Front-end development', 'Design systems'],
   },
+  {
+    index: '06',
+    title: 'AI',
+    line: 'AI as a creative tool — always directed by hand.',
+    items: ['AI creative production', 'Brand systems', 'AI-assisted animation', 'Text-to-3D characters', 'Creative workflows'],
+  },
 ];
 
 export const process = {
@@ -121,7 +134,7 @@ export const about = {
   ],
   credentials: [
     'First Class BA (Hons) Fine Art, Loughborough University, 2019',
-    'School of the Arts, English & Drama — Outstanding Final Year Student',
+    'Outstanding Student Award, School of the Arts, English and Drama',
     'Exhibited in London, New York, Tokyo, Lisbon and Vietnam',
     'Large-scale commissions for schools and companies',
     'Based in Thailand, working internationally',

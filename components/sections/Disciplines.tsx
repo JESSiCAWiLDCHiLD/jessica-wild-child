@@ -6,14 +6,14 @@ export function Disciplines() {
     <section id="disciplines" className="room">
       <SectionHeader
         title="What I create"
-        standfirst="Five disciplines that feed each other."
+        standfirst="Six disciplines that feed each other."
       />
 
-      <ul className="mt-14 grid grid-cols-2 gap-x-6 gap-y-10 border-t border-chalk/10 pt-8 md:grid-cols-3 lg:grid-cols-5">
+      <ul className="mt-14 grid grid-cols-2 gap-x-6 gap-y-10 border-t border-chalk/10 pt-8 md:grid-cols-3 xl:grid-cols-6">
         {disciplines.map((d) => (
           <li key={d.index} className="text-center">
             <span className="tag text-accent/80">{d.index}</span>
-            <h3 className="mt-3 whitespace-nowrap font-display text-2xl md:text-3xl">{d.title}</h3>
+            <h3 className="mt-3 whitespace-nowrap font-display text-xl md:text-2xl">{d.title}</h3>
             <p className="mt-3 text-sm leading-relaxed opacity-60">{d.line}</p>
             <ul className="mt-4 space-y-1.5">
               {d.items.map((item) => (

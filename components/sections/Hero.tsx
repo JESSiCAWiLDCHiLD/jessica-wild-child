@@ -42,7 +42,16 @@ export function Hero() {
               {hero.name}
             </span>
             <span className="mt-5 block whitespace-nowrap font-display text-mega" style={fade(120)}>
-              {hero.title}
+              {/* Sparkle characters (₊⊹) drawn smaller and in the accent colour */}
+              {hero.title.split(/([₊⊹]+)/).map((part, i) =>
+                /[₊⊹]/.test(part) ? (
+                  <span key={i} aria-hidden className="mx-[0.15em] inline-block align-middle text-[0.42em] font-normal text-accent">
+                    {part}
+                  </span>
+                ) : (
+                  <span key={i}>{part.trim()}</span>
+                ),
+              )}
             </span>
           </h1>
 
