@@ -23,7 +23,7 @@ export const hero = {
   title: 'world-builder',
   role: 'multidisciplinary artist & creative director',
   standfirst:
-    'Working where art, technology and AI meet. Every character starts as a hand drawing, then grows into 3D, animation, AI-driven worlds and the websites they live on.',
+    'Exploring the intersection of art, technology and AI.',
   primaryCta: { label: 'Explore the world', href: '#disciplines' },
   secondaryCta: { label: 'Start a project', href: '#contact' },
   // The interactive 3D mascot — replaces the two drifting cut-outs
@@ -113,10 +113,11 @@ export const process = {
 export const about = {
   heading: 'About',
   body: [
-    'Jessica Mannings is a multidisciplinary British artist and the creator of Wild Child World.',
+    'Jessica Mannings is a British multidisciplinary artist, creative technologist and the creator of Wild Child World.',
     'Originally trained as a painter, her practice has expanded across digital art, character design, animation, 3D and immersive environments.',
+    'She works at the edge of emerging technology — experimenting with AI, 3D and new creative tools to find out what art can become, then designing and building the interfaces, UI animation and interactive prototypes that bring those ideas to life.',
     'Her work explores imagination, human psychology and the strange worlds that exist between inner experience and physical reality.',
-    'Today she applies that same approach to creating distinctive characters and environments for organisations, spaces and brands.',
+    'Today she brings that same approach to characters, digital experiences and environments for organisations, spaces and brands.',
   ],
   credentials: [
     'First Class BA (Hons) Fine Art, Loughborough University, 2019',

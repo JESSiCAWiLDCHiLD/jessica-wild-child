@@ -7,12 +7,12 @@ export function WildChildWorld() {
 
   return (
     <section id={w.id} className="room relative overflow-hidden">
-      <div className="max-w-reading">
+      <div className="mx-auto max-w-reading text-center">
         <span className="tag mb-5 block opacity-50">Original intellectual property</span>
         <Reveal as="h2" className="text-huge">
           {w.heading}
         </Reveal>
-        <p className="mt-8 max-w-reading text-lead opacity-75">{w.standfirst}</p>
+        <p className="mx-auto mt-8 max-w-reading text-lead opacity-75">{w.standfirst}</p>
       </div>
 
       {/* Title card — the yeti's own 3D model and physical print now
@@ -50,10 +50,10 @@ export function WildChildWorld() {
         ))}
       </div>
 
-      <div className="mt-24 grid-12 gap-y-10">
-        <p className="col-span-4 max-w-reading text-big font-display md:col-span-6">{w.archetype}</p>
+      <div className="mx-auto mt-24 flex max-w-2xl flex-col items-center gap-10">
+        <p className="max-w-reading text-center text-big font-display">{w.archetype}</p>
 
-        <ol className="col-span-4 md:col-span-5 md:col-start-8">
+        <ol className="w-full max-w-md">
           {w.chain.map((link, i) => (
             <li key={link.label} className="flex gap-5 border-t border-chalk/15 py-4">
               <span className="tag w-8 shrink-0 pt-1 opacity-40">{String(i + 1).padStart(2, '0')}</span>

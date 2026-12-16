@@ -7,8 +7,8 @@ export function GeoBitmineCaseStudy() {
 
   return (
     <section id={p.id} className="room">
-      <div className="grid-12 items-end gap-y-8">
-        <div className="col-span-4 md:col-span-7">
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-y-6 text-center">
+        <div className="w-full">
           <span className="tag mb-5 block opacity-50">
             {p.client} · {p.place} · {p.year}
           </span>
@@ -16,7 +16,7 @@ export function GeoBitmineCaseStudy() {
             {p.title}
           </Reveal>
         </div>
-        <p className="col-span-4 max-w-reading text-lead opacity-70 md:col-span-5">{p.standfirst}</p>
+        <p className="max-w-reading text-lead opacity-70">{p.standfirst}</p>
       </div>
 
       <Reveal className="mt-14">
@@ -27,7 +27,7 @@ export function GeoBitmineCaseStudy() {
           runs as text only rather than a placeholder box next to it. */}
       <div className="mt-16 space-y-6">
         {p.body.map((para) => (
-          <p key={para} className="max-w-reading text-lead opacity-75">
+          <p key={para} className="mx-auto max-w-reading text-center text-lead opacity-75">
             {para}
           </p>
         ))}

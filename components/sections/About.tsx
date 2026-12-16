@@ -5,8 +5,8 @@ import { about } from '@/content/site';
 export function About() {
   return (
     <section id="about" className="room">
-      <div className="grid-12 gap-y-12">
-        <div className="col-span-4 md:col-span-5">
+      <div className="mx-auto flex max-w-2xl flex-col items-center gap-12 text-center">
+        <div className="w-full max-w-sm">
           <Reveal>
             <Figure
               src="/images/studio/photo-of-me.jpg"
@@ -17,11 +17,11 @@ export function About() {
           </Reveal>
         </div>
 
-        <div className="col-span-4 md:col-span-6 md:col-start-7">
+        <div className="w-full">
           <h2 className="font-display text-huge">{about.heading}</h2>
           <div className="mt-8 space-y-5">
             {about.body.map((para) => (
-              <p key={para} className="max-w-reading text-lead opacity-75">
+              <p key={para} className="mx-auto max-w-reading text-lead opacity-75">
                 {para}
               </p>
             ))}
@@ -35,7 +35,7 @@ export function About() {
             ))}
           </ul>
 
-          <p className="mt-8 max-w-reading text-sm leading-relaxed opacity-40">{about.background}</p>
+          <p className="mx-auto mt-8 max-w-reading text-sm leading-relaxed opacity-40">{about.background}</p>
         </div>
       </div>
 

@@ -18,14 +18,14 @@ export function SectionHeader({
   className?: string;
 }) {
   return (
-    <header className={clsx('relative', className)}>
+    <header className={clsx('relative mx-auto max-w-3xl text-center', className)}>
       {index ? <span className="tag mb-5 block opacity-50">{index}</span> : null}
       <Reveal as="h2" className="font-display text-huge">
         {title}
       </Reveal>
       {standfirst ? (
         <Reveal delay={90}>
-          <p className="mt-6 max-w-reading text-lead opacity-75">{standfirst}</p>
+          <p className="mx-auto mt-6 max-w-reading text-lead opacity-75">{standfirst}</p>
         </Reveal>
       ) : null}
       {children}

@@ -42,6 +42,13 @@
     text-wrap: balance;
   }
 
+  /* Section and card titles in capitals (the hero h1 keeps its own styling). */
+  h2,
+  h3 {
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+
   p {
     text-wrap: pretty;
   }
@@ -60,7 +67,9 @@
 
   @media (min-width: 1024px) {
     .room {
+      /* Equal on both sides so content sits centred despite the rail. */
       padding-left: calc(var(--gutter) + var(--rail));
+      padding-right: calc(var(--gutter) + var(--rail));
     }
   }
 

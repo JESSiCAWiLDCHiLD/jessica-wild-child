@@ -13,14 +13,14 @@ export function FoxCharacter() {
 
   return (
     <section id={p.id} className="room room--light">
-      <div className="grid-12 items-end gap-y-6">
-        <div className="col-span-4 md:col-span-7">
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-y-6 text-center">
+        <div className="w-full">
           <span className="tag mb-5 block opacity-50">{p.label}</span>
           <Reveal as="h2" className="text-huge">
             {p.title}
           </Reveal>
         </div>
-        <p className="col-span-4 max-w-reading text-lead opacity-70 md:col-span-5">{p.standfirst}</p>
+        <p className="max-w-reading text-lead opacity-70">{p.standfirst}</p>
       </div>
       <p className="mt-4 text-xs opacity-45">{p.disclaimer}</p>
 

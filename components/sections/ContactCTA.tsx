@@ -3,10 +3,10 @@ import { contact, site } from '@/content/site';
 export function ContactCTA() {
   return (
     <section id="contact" className="room room--light">
-      <div className="grid-12 gap-y-12">
-        <div className="col-span-4 md:col-span-7">
+      <div className="mx-auto flex max-w-2xl flex-col items-center gap-14 text-center">
+        <div className="w-full">
           <h2 className="font-display text-huge">{contact.heading}</h2>
-          <p className="mt-8 max-w-reading text-lead opacity-70">{contact.standfirst}</p>
+          <p className="mx-auto mt-8 max-w-reading text-lead opacity-70">{contact.standfirst}</p>
 
           <a
             href={`mailto:${site.email}`}
@@ -15,9 +15,9 @@ export function ContactCTA() {
             {site.email}
           </a>
 
-          <p className="mt-8 max-w-measure text-sm opacity-55">{contact.availability}</p>
+          <p className="mx-auto mt-8 max-w-measure text-sm opacity-55">{contact.availability}</p>
 
-          <ul className="mt-8 flex gap-6">
+          <ul className="mt-8 flex justify-center gap-6">
             {site.socials.map((s) => (
               <li key={s.href}>
                 <a href={s.href} className="link-underline text-sm opacity-70" target="_blank" rel="noreferrer">
@@ -28,7 +28,7 @@ export function ContactCTA() {
           </ul>
         </div>
 
-        <div className="col-span-4 md:col-span-4 md:col-start-9">
+        <div className="w-full max-w-md">
           <h3 className="tag mb-6 opacity-50">Things people ask for</h3>
           <ul className="border-t border-ink/15">
             {contact.prompts.map((p) => (

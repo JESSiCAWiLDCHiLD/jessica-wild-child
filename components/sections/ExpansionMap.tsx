@@ -21,12 +21,12 @@ const HEX: Record<string, string> = {
 export function ExpansionMap() {
   return (
     <section id={expansion.id} className="room overflow-hidden">
-      <div className="grid-12 items-end gap-y-8">
-        <h2 className="col-span-4 text-huge md:col-span-7">
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-y-6 text-center">
+        <h2 className="text-huge">
           <span className="block">{expansion.heading}</span>
           <span className="block text-accent">{expansion.heading2}</span>
         </h2>
-        <div className="col-span-4 max-w-reading md:col-span-5">
+        <div className="max-w-reading">
           <p className="text-lead opacity-70">{expansion.standfirst}</p>
           <p className="mt-2 text-lead opacity-70">{expansion.standfirst2}</p>
         </div>

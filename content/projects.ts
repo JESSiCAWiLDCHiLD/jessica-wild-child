@@ -164,6 +164,24 @@ export const dimension = {
       ],
     },
     {
+      name: 'Meshy character studies',
+      note: [
+        'Existing Wild Child artworks fed into Meshy — a text-to-3D model — to test how far a digitally-drawn character can be pushed into a fully modelled one without redrawing it from scratch.',
+        'These characters are not isolated AI outputs. They are developed from an existing original IP, with recurring colour, form, symbolism and personality so each new character feels unique while still belonging to the same world.',
+      ],
+      asset: { src: null, alt: 'Meshy-generated 3D character, rotating' } as Asset,
+      video: '/images/characters/wild-child-3d-experiment.MOV',
+      smallVideo: true, // 480x848 screen recording — never display large
+      // Video + all four stills on the left, text on the right.
+      layout: 'split-right' as const,
+      gallery: [
+        { src: '/images/characters/wild-child-3d-experiment-1.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
+        { src: '/images/characters/wild-child-3d-experiment-2JPG.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
+        { src: '/images/characters/wild-child-3d-experiment-3.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
+        { src: '/images/characters/wild-child-3d-experiment-4.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
+      ],
+    },
+    {
       name: 'Temple Tiger',
       note: 'Inspired by the ornament of Thai temple architecture, then sketched and rebuilt as a fully surfaced 3D model via the Meshy workflow.',
       asset: { src: null, alt: 'Tiger 3D character, rotating' } as Asset,
@@ -216,24 +234,6 @@ export const dimension = {
         ],
       },
       tall: true,
-    },
-    {
-      name: 'Meshy character studies',
-      note: [
-        'Existing Wild Child artworks fed into Meshy — a text-to-3D model — to test how far a digitally-drawn character can be pushed into a fully modelled one without redrawing it from scratch.',
-        'These characters are not isolated AI outputs. They are developed from an existing original IP, with recurring colour, form, symbolism and personality so each new character feels unique while still belonging to the same world.',
-      ],
-      asset: { src: null, alt: 'Meshy-generated 3D character, rotating' } as Asset,
-      video: '/images/characters/wild-child-3d-experiment.MOV',
-      smallVideo: true, // 480x848 screen recording — never display large
-      // Video + all four stills on the left, text on the right.
-      layout: 'split-right' as const,
-      gallery: [
-        { src: '/images/characters/wild-child-3d-experiment-1.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
-        { src: '/images/characters/wild-child-3d-experiment-2JPG.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
-        { src: '/images/characters/wild-child-3d-experiment-3.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
-        { src: '/images/characters/wild-child-3d-experiment-4.JPG', alt: 'Meshy-generated 3D character study' } as Asset,
-      ],
     },
     // No "physical form" row for this section's own cast (Feral Baby,
     // Strawbugs, Temple Tiger) — none of them exist as a physical

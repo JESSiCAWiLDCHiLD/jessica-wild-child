@@ -9,10 +9,10 @@ export function Credentials() {
         {credentials.groups.map((g, i) => (
           <div
             key={g.label}
-            className={`flex flex-col gap-1 py-4 md:flex-row md:items-baseline md:gap-8 ${i > 0 ? 'border-t border-chalk/10' : ''}`}
+            className={`flex flex-col items-center gap-1.5 py-4 text-center ${i > 0 ? 'border-t border-chalk/10' : ''}`}
           >
-            <dt className="tag shrink-0 text-accent/80 md:w-52">{g.label}</dt>
-            <dd className="flex flex-wrap text-sm leading-relaxed opacity-75">
+            <dt className="tag text-accent/80">{g.label}</dt>
+            <dd className="flex flex-wrap justify-center text-sm leading-relaxed opacity-75">
               {g.items.map((item, j) => (
                 <span key={item} className="lg:whitespace-nowrap">
                   {item}

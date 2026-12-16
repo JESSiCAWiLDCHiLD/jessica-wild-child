@@ -25,18 +25,18 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-[100svh] items-center overflow-hidden px-[var(--gutter)] pb-16 pt-28 lg:pl-[calc(var(--gutter)+var(--rail))]"
+      className="relative flex min-h-[100svh] items-center justify-center overflow-hidden px-[var(--gutter)] pb-16 pt-24"
     >
-      <div className="grid w-full grid-cols-1 items-center gap-10 md:grid-cols-12 md:gap-6">
-        {/* 3D mascot: own column on desktop, above the type on mobile */}
+      <div className="flex w-full flex-col items-center gap-8 text-center">
+        {/* 3D mascot, centred above the type */}
         <div
-          className="relative order-first mx-auto aspect-square w-[78vw] max-w-[440px] md:order-last md:col-span-5 md:col-start-8 md:w-full md:max-w-none"
+          className="relative aspect-square w-[70vw] max-w-[340px]"
           style={fade(300)}
         >
           <ModelViewer src={hero.model.src} alt={hero.model.alt} className="h-full w-full" />
         </div>
 
-        <div className="relative z-10 md:col-span-7">
+        <div className="relative z-10 flex flex-col items-center">
           <h1>
             <span className="block font-sans text-[0.8rem] uppercase tracking-[0.32em] md:text-[0.9rem]" style={fade(0)}>
               {hero.name}
@@ -50,11 +50,11 @@ export function Hero() {
             {hero.role}
           </p>
 
-          <span className="my-10 block h-px w-16 bg-accent/70" style={fade(360)} />
+          <span className="my-8 block h-px w-16 bg-accent/70" style={fade(360)} />
 
           <div style={fade(480)}>
-            <p className="max-w-reading text-base leading-relaxed opacity-70 md:text-lg">{hero.standfirst}</p>
-            <div className="mt-10 flex flex-wrap items-center gap-3">
+            <p className="mx-auto max-w-reading text-base leading-relaxed opacity-70 md:text-lg">{hero.standfirst}</p>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <a
                 href={hero.primaryCta.href}
                 className="bg-chalk px-6 py-3 text-xs uppercase tracking-[0.14em] text-ink transition-colors duration-300 hover:bg-accent"

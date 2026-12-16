@@ -7,16 +7,16 @@ export function UiWork() {
 
   return (
     <section id={p.id} className="room">
-      <div className="grid-12 items-end gap-y-8">
-        <div className="col-span-4 md:col-span-7">
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-y-6 text-center">
+        <div className="w-full">
           <span className="tag mb-5 block text-accent/80">{p.kicker}</span>
           <Reveal as="h2" className="text-huge">
             {p.title}
           </Reveal>
           <p className="mt-4 text-xs uppercase tracking-[0.14em] text-accent">★ {p.award}</p>
         </div>
-        <div className="col-span-4 md:col-span-5">
-          <p className="max-w-reading text-base leading-relaxed opacity-70 md:text-lg">{p.standfirst}</p>
+        <div>
+          <p className="mx-auto max-w-reading text-base leading-relaxed opacity-70 md:text-lg">{p.standfirst}</p>
           <a
             href={p.href}
             target="_blank"

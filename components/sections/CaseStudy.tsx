@@ -14,8 +14,8 @@ export function StChristophersCaseStudy() {
 
   return (
     <section id={p.id} className="room room--light">
-      <div className="grid-12 items-start gap-y-8">
-        <div className="col-span-4 md:col-span-7">
+      <div className="mx-auto flex max-w-3xl flex-col items-center gap-y-6 text-center">
+        <div className="w-full">
           <span className="tag mb-5 block opacity-50">
             {p.client} · {p.place} · {p.year}
           </span>
@@ -23,13 +23,13 @@ export function StChristophersCaseStudy() {
             {p.title}
           </Reveal>
         </div>
-        <p className="col-span-4 max-w-reading text-lead opacity-70 md:col-span-5">{p.standfirst}</p>
+        <p className="max-w-reading text-lead opacity-70">{p.standfirst}</p>
       </div>
 
       {/* Process gets one line of credibility, not a section — the
           murals are the actual proof. The preliminary sketches and
           brainstorm boards are still shown, just kept to one small row. */}
-      <p className="mt-6 max-w-reading text-sm opacity-50">{p.methodNote}</p>
+      <p className="mx-auto mt-6 max-w-reading text-center text-sm opacity-50">{p.methodNote}</p>
       {/* Every item gets the same explicit height directly (md:h-[...])
           and computes its own width from that via aspect-ratio — the
           same technique used for Feral Baby/Strawbugs. A max-width
@@ -38,7 +38,7 @@ export function StChristophersCaseStudy() {
           intrinsic size, so a bare max-w has nothing to cap and
           silently does nothing (which is why earlier attempts to just
           make these "bigger" had no visible effect). */}
-      <div className="mt-4 flex flex-col gap-6 md:flex-row md:flex-wrap md:items-start">
+      <div className="mt-4 flex flex-col gap-6 md:flex-row md:flex-wrap md:items-start md:justify-center">
         {p.sketches.map((s) => (
           <div key={s.src} className="w-full md:w-auto md:shrink-0">
             <Reveal>
@@ -69,8 +69,8 @@ export function StChristophersCaseStudy() {
 
       {/* The four murals — the lead work. */}
       <div className="mt-16">
-        <h3 className="font-display text-big">Four year groups</h3>
-        <p className="mt-3 max-w-measure text-sm opacity-60">
+        <h3 className="text-center font-display text-big">Four year groups</h3>
+        <p className="mx-auto mt-3 max-w-measure text-center text-sm opacity-60">
           Printed and installed across the primary school, where the children see their own curriculum on the
           walls every day.
         </p>
