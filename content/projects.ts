@@ -224,7 +224,7 @@ export const dimension = {
         'These characters are not isolated AI outputs. They are developed from an existing original IP, with recurring colour, form, symbolism and personality so each new character feels unique while still belonging to the same world.',
       ],
       asset: { src: null, alt: 'Meshy-generated 3D character, rotating' } as Asset,
-      video: '/images/characters/wild-child-3d-experiment.MOV',
+      video: '/images/characters/wild-child-3d-experiment.mp4',
       smallVideo: true, // 480x848 screen recording — never display large
       // Video + all four stills on the left, text on the right.
       layout: 'split-right' as const,
