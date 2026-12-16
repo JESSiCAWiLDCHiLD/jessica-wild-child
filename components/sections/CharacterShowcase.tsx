@@ -102,54 +102,41 @@ export function CharacterShowcase() {
           // resolution.
           const wide = project.forceWide || (i % 3 === 0 && !project.smallVideo);
 
-          // Feral Baby and Strawbugs. Feral Baby renders at its own
-          // natural (portrait) ratio, which sets the row's height;
-          // Strawbugs stretches to that exact same height via flex,
-          // staying square (its own aspect-ratio computes the width
-          // that goes with that height — not a fixed box).
-          //
-          // Both media items get their height directly (md:h-[...]),
-          // and compute their own width from it via `aspect-ratio` —
-          // rather than one stretching to match the OTHER via flex
-          // cross-axis stretch, which was pulling in the full height
-          // of Feral Baby's column (image + heading + paragraph) and
-          // making the square balloon far bigger than intended.
+          // Feral Baby and Strawbugs, each with its own name and note.
           if (project.layout === 'paired-originals' && project.left && project.right) {
             return (
               <article key={i} className="col-span-4 md:col-span-12">
-                <div className="flex flex-col gap-8 md:flex-row md:flex-wrap md:items-start">
-                  <div className="w-full md:min-w-[240px] md:flex-1">
+                {/* Four columns on wide screens: Feral Baby text | Feral Baby |
+                    Strawbugs | Strawbugs text, all on one row. The column
+                    fractions keep both pieces the same height (Feral Baby is
+                    900x1236, Strawbugs is square). Mid-size screens show a
+                    2x2 grid with each name beside its own piece. */}
+                <div className="grid gap-8 md:grid-cols-2 md:items-center md:gap-x-8 md:gap-y-12 xl:grid-cols-[1.2fr_1.456fr_2fr_1.2fr] xl:items-start xl:gap-x-6">
+                  <div>
                     <h3 className="font-display text-xl md:text-2xl">{project.left.name}</h3>
                     <Note note={project.left.note} />
                   </div>
-                  <div className="w-full md:w-auto md:shrink-0">
-                    <Reveal>
-                      <div className="relative mx-auto md:mx-0 md:h-[520px]" style={{ aspectRatio: project.left.ratio }}>
-                        <Figure src={project.left.asset.src} alt={project.left.asset.alt} fillHeight className="h-full" sizes="420px" />
-                      </div>
-                    </Reveal>
-                  </div>
-                  {/* Kept an exact square (not cropped to fit) — same
-                      fixed height as Feral Baby, and `fit="contain"`
-                      shows the whole clip inside it rather than
-                      cropping, since the source isn't pixel-perfect
-                      square (810x826). */}
-                  <div className="w-full md:w-auto md:shrink-0">
-                    <Reveal>
-                      <div className="relative mx-auto md:mx-0 md:h-[520px]" style={{ aspectRatio: '1 / 1' }}>
-                        <Figure
-                          src={project.right.asset.src}
-                          alt={project.right.asset.alt}
-                          video={project.right.video}
-                          fillHeight
-                          fit="contain"
-                          className="h-full"
-                          sizes="520px"
-                        />
-                      </div>
-                    </Reveal>
-                  </div>
-                  <div className="w-full md:min-w-[240px] md:flex-1">
+                  <Reveal>
+                    <div className="relative mx-auto w-full max-w-[360px] xl:max-w-none" style={{ aspectRatio: project.left.ratio }}>
+                      <Figure src={project.left.asset.src} alt={project.left.asset.alt} fillHeight className="h-full" sizes="(max-width: 1280px) 360px, 22vw" />
+                    </div>
+                  </Reveal>
+                  {/* Kept an exact square; `fit="contain"` shows the whole
+                      clip rather than cropping (source is 810x826). */}
+                  <Reveal>
+                    <div className="relative mx-auto w-full max-w-[480px] xl:max-w-none" style={{ aspectRatio: '1 / 1' }}>
+                      <Figure
+                        src={project.right.asset.src}
+                        alt={project.right.asset.alt}
+                        video={project.right.video}
+                        fillHeight
+                        fit="contain"
+                        className="h-full"
+                        sizes="(max-width: 1280px) 480px, 30vw"
+                      />
+                    </div>
+                  </Reveal>
+                  <div>
                     <h3 className="font-display text-xl md:text-2xl">{project.right.name}</h3>
                     <Note note={project.right.note} />
                   </div>
