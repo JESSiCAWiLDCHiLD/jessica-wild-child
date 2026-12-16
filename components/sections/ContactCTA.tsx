@@ -5,12 +5,12 @@ export function ContactCTA() {
     <section id="contact" className="room room--light">
       <div className="grid-12 gap-y-12">
         <div className="col-span-4 md:col-span-7">
-          <h2 className="font-display text-mega font-extrabold">{contact.heading}</h2>
+          <h2 className="font-display text-huge">{contact.heading}</h2>
           <p className="mt-8 max-w-reading text-lead opacity-70">{contact.standfirst}</p>
 
           <a
             href={`mailto:${site.email}`}
-            className="link-underline mt-12 inline-block font-display text-big text-magenta"
+            className="link-underline mt-12 inline-block font-display text-big"
           >
             {site.email}
           </a>

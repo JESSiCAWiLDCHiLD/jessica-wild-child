@@ -4,9 +4,10 @@ import { Reveal } from '@/components/ui/Reveal';
 import { expansion } from '@/content/expansion';
 
 const HEX: Record<string, string> = {
-  magenta: '#FF1E6F',
-  acid: '#B9F227',
-  cyan: '#19E0D2',
+  // Muted editorial tones; the three branches still need to read as distinct.
+  magenta: '#C8B48C',
+  acid: '#A9BBA8',
+  cyan: '#B3A6C9',
 };
 
 /**
@@ -21,9 +22,9 @@ export function ExpansionMap() {
   return (
     <section id={expansion.id} className="room overflow-hidden">
       <div className="grid-12 items-end gap-y-8">
-        <h2 className="col-span-4 text-huge font-extrabold md:col-span-7">
+        <h2 className="col-span-4 text-huge md:col-span-7">
           <span className="block">{expansion.heading}</span>
-          <span className="block text-magenta">{expansion.heading2}</span>
+          <span className="block text-accent">{expansion.heading2}</span>
         </h2>
         <div className="col-span-4 max-w-reading md:col-span-5">
           <p className="text-lead opacity-70">{expansion.standfirst}</p>

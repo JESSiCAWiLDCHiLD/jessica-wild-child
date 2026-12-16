@@ -25,12 +25,12 @@
   }
 
   ::selection {
-    background: theme('colors.magenta');
-    color: theme('colors.chalk');
+    background: theme('colors.accent');
+    color: theme('colors.ink');
   }
 
   :focus-visible {
-    outline: 2px solid theme('colors.cyan');
+    outline: 1px solid theme('colors.accent');
     outline-offset: 3px;
   }
 
@@ -38,6 +38,7 @@
   h2,
   h3 {
     @apply font-display;
+    font-weight: 500;
     text-wrap: balance;
   }
 
@@ -130,6 +131,7 @@
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+    transition-delay: 0s !important;
   }
 
   .reveal-mask {

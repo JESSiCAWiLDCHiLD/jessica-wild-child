@@ -9,7 +9,7 @@ export function WildChildWorld() {
     <section id={w.id} className="room relative overflow-hidden">
       <div className="max-w-reading">
         <span className="tag mb-5 block opacity-50">Original intellectual property</span>
-        <Reveal as="h2" className="text-huge font-extrabold">
+        <Reveal as="h2" className="text-huge">
           {w.heading}
         </Reveal>
         <p className="mt-8 max-w-reading text-lead opacity-75">{w.standfirst}</p>

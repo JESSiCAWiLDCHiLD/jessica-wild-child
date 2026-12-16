@@ -10,13 +10,15 @@ import { ExpansionMap } from '@/components/sections/ExpansionMap';
 import { WildChildWorld } from '@/components/sections/WildChildWorld';
 import { GeoBitmineCaseStudy } from '@/components/sections/GeoBitmine';
 import { HungryHamstersCaseStudy } from '@/components/sections/HungryHamsters';
+import { UiWork } from '@/components/sections/UiWork';
+import { AiWorkflow } from '@/components/sections/AiWorkflow';
 import { Process } from '@/components/sections/Process';
 import { About } from '@/components/sections/About';
 import { ContactCTA } from '@/components/sections/ContactCTA';
 import { Footer } from '@/components/sections/Footer';
 
 /**
- * Homepage order follows the brief exactly. Sections are independent
+ * Order: AI creative workflow leads the work; murals come last. Sections are independent
  * components reading from /content, so reordering is a matter of
  * moving a line here.
  */
@@ -29,13 +31,15 @@ export default function HomePage() {
         <Hero />
         <Credentials />
         <Disciplines />
+        <AiWorkflow />
         <CharacterShowcase />
         <FoxCharacter />
         <ExpansionMap />
         <WildChildWorld />
+        <HungryHamstersCaseStudy />
+        <UiWork />
         <StChristophersCaseStudy />
         <GeoBitmineCaseStudy />
-        <HungryHamstersCaseStudy />
         <Process />
         <About />
         <ContactCTA />

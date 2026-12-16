@@ -16,7 +16,7 @@ export function FoxCharacter() {
       <div className="grid-12 items-end gap-y-6">
         <div className="col-span-4 md:col-span-7">
           <span className="tag mb-5 block opacity-50">{p.label}</span>
-          <Reveal as="h2" className="text-huge font-extrabold">
+          <Reveal as="h2" className="text-huge">
             {p.title}
           </Reveal>
         </div>

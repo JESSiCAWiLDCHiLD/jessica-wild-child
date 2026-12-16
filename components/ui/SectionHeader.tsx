@@ -20,7 +20,7 @@ export function SectionHeader({
   return (
     <header className={clsx('relative', className)}>
       {index ? <span className="tag mb-5 block opacity-50">{index}</span> : null}
-      <Reveal as="h2" className={clsx('font-display', align === 'wide' ? 'text-huge' : 'text-big')}>
+      <Reveal as="h2" className="font-display text-huge">
         {title}
       </Reveal>
       {standfirst ? (

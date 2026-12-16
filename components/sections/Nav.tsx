@@ -30,11 +30,11 @@ export function Nav() {
       )}
     >
       <div className="flex items-center justify-between gap-4 px-[var(--gutter)] py-4 md:py-5">
-        <a href="#top" className="font-display text-base leading-none tracking-tight md:text-lg">
+        <a href="#top" className="whitespace-nowrap font-display text-base leading-none tracking-tight md:text-lg">
           {site.name}
         </a>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Sections">
+        <nav className="hidden items-center gap-6 whitespace-nowrap lg:flex xl:gap-7" aria-label="Sections">
           {nav.map((item) => (
             <a key={item.href} href={item.href} className="link-underline text-sm opacity-75 hover:opacity-100">
               {item.label}
@@ -42,7 +42,7 @@ export function Nav() {
           ))}
           <a
             href="#contact"
-            className="border border-chalk/40 px-4 py-2 text-sm transition-colors duration-300 hover:border-magenta hover:text-magenta"
+            className="border border-chalk/40 px-4 py-2 text-sm transition-colors duration-300 hover:border-accent hover:text-accent"
           >
             Start a project
           </a>
@@ -53,14 +53,14 @@ export function Nav() {
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-label={open ? 'Close menu' : 'Open menu'}
-          className="relative z-50 md:hidden"
+          className="relative z-50 lg:hidden"
         >
           <span className="tag">{open ? 'Close' : 'Menu'}</span>
         </button>
       </div>
 
       {open ? (
-        <div className="fixed inset-0 z-40 flex flex-col justify-center gap-6 bg-ink px-[var(--gutter)] md:hidden">
+        <div className="fixed inset-0 z-40 flex flex-col justify-center gap-6 bg-ink px-[var(--gutter)] lg:hidden">
           {nav.map((item) => (
             <a
               key={item.href}
@@ -74,7 +74,7 @@ export function Nav() {
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="mt-4 font-display text-big text-magenta"
+            className="mt-4 font-display text-big text-accent"
           >
             Start a project
           </a>

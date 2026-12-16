@@ -39,7 +39,9 @@ export function Reveal({
           }
         });
       },
-      { rootMargin: '0px 0px -12% 0px', threshold: 0.08 },
+      // threshold 0: the mask (clip-path) makes Chrome report a 0 ratio, so any
+      // positive threshold would never be reached and content would stay hidden.
+      { rootMargin: '0px 0px -12% 0px', threshold: 0 },
     );
     io.observe(el);
     return () => io.disconnect();

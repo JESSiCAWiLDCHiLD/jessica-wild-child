@@ -17,7 +17,7 @@ export function HungryHamstersCaseStudy() {
           <span className="tag mb-5 block opacity-50">
             {p.client} · {p.place} · {p.year}
           </span>
-          <Reveal as="h2" className="text-huge font-extrabold">
+          <Reveal as="h2" className="text-huge">
             {p.title}
           </Reveal>
         </div>

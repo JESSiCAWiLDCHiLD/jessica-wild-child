@@ -6,13 +6,13 @@ export function GeoBitmineCaseStudy() {
   const p = geobitmine;
 
   return (
-    <section id={p.id} className="room room--light">
+    <section id={p.id} className="room">
       <div className="grid-12 items-end gap-y-8">
         <div className="col-span-4 md:col-span-7">
           <span className="tag mb-5 block opacity-50">
             {p.client} · {p.place} · {p.year}
           </span>
-          <Reveal as="h2" className="text-huge font-extrabold">
+          <Reveal as="h2" className="text-huge">
             {p.title}
           </Reveal>
         </div>

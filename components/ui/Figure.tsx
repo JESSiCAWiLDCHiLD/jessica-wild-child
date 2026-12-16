@@ -36,10 +36,9 @@ function videoMimeType(path: string): string {
 }
 
 /**
- * Every image (and now video) on the site goes through here. When
- * `src` is null and no `video` is given, the component renders a
- * clearly labelled gap instead of inventing content — so missing
- * assets are visible rather than hidden.
+ * Every image (and video) on the site goes through here. When `src` is null and no `video` is given, the
+ * figure is left out entirely (see ASSETS-NEEDED.md for what's missing),
+ * so the public page never shows an empty box.
  */
 export function Figure({
   src,
@@ -82,6 +81,7 @@ export function Figure({
     };
   }, [video]);
 
+  if (!src && !video) return null;
   return (
     <figure className={clsx('relative', fillHeight && 'flex h-full flex-col', className)}>
       <div

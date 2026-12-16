@@ -8,21 +8,22 @@
 export const site = {
   name: 'Jessica Wild Child',
   legalName: 'Jessica Daisy Mannings',
-  role: 'Character & world artist',
+  role: 'World-builder, multidisciplinary artist & creative director',
   email: 'mannings.jess@gmail.com',
   socials: [
     { label: 'Instagram', href: 'https://www.instagram.com/jessicawildchild/' },
     { label: 'X', href: 'https://x.com/jesscawildchild' },
   ],
   metaDescription:
-    'Jessica Wild Child creates original characters and visual worlds for brands, schools and physical spaces — built out through 3D, animation, murals and installation.',
+    'Jessica Wild Child is a world-builder working across art, technology and AI — original characters, 3D, animation, AI creative workflows and websites.',
 };
 
 export const hero = {
-  line1: 'I build characters',
-  line2: '& the worlds around them',
+  name: 'Jessica Wild Child',
+  title: 'world-builder',
+  role: 'multidisciplinary artist & creative director',
   standfirst:
-    'Original characters built into complete visual worlds — drawn, modelled in 3D, animated, and extended across campaigns, products, digital experiences and physical spaces.',
+    'Working where art, technology and AI meet. Every character starts as a hand drawing, then grows into 3D, animation, AI-driven worlds and the websites they live on.',
   primaryCta: { label: 'Explore the world', href: '#disciplines' },
   secondaryCta: { label: 'Start a project', href: '#contact' },
   // The interactive 3D mascot — replaces the two drifting cut-outs
@@ -34,24 +35,32 @@ export const hero = {
 };
 
 export const credentials = {
-  heading: 'Commissioned work',
-  clients: [
-    { name: "St Christopher's School", place: 'Bahrain', year: '2021', note: 'Four year-group murals' },
-    { name: 'GeoBitmine', place: 'United States', year: '2024', note: 'Digital mural' },
-  ],
-  exhibitions: [
-    'NFT SOHO, London — 2021',
-    'NFT NYC, Times Square — 2021, 2022',
-    'ETH Tokyo — 2023',
-    "Vietnam's first crypto-canvas exhibition, solo — 2023",
-    'NamFungible, solo — 2023',
-    'Non Fungible Conference, Lisbon — 2024',
-  ],
-  facts: [
-    { value: 'First Class', label: 'BA (Hons) Fine Art, Loughborough, 2019' },
-    { value: '100+', label: 'Commissioned works delivered' },
-    { value: '2.1m', label: 'Tallest painted canvas to date' },
-    { value: 'Asia', label: 'Based in Thailand, working internationally' },
+  groups: [
+    {
+      label: 'Notable commissions',
+      items: [
+        "St Christopher's School, Bahrain",
+        // verify: confirm territory/office location for GeoBitmine
+        'GeoBitmine',
+        'BAYC #8420 for BitBoy Crypto (Ben Armstrong)',
+      ],
+    },
+    {
+      label: 'Notable achievements',
+      items: ['BNB Hackathon winner — CoinMarketCap & Atlas track', '100+ commissioned works delivered', 'First Class BA (Hons) Fine Art'],
+    },
+    {
+      label: 'Exhibited',
+      items: [
+        'NFT NYC, Times Square',
+        'NFT SOHO, London',
+        'NFT UK, London',
+        'ETH Tokyo',
+        'Non Fungible Conference, Lisbon',
+        'Crypto-canvas solo show, Vietnam',
+        'NamFungible (solo)',
+      ],
+    },
   ],
 };
 
@@ -79,6 +88,12 @@ export const disciplines = [
     title: 'Motion',
     line: 'Breath, weight and life-force — the thing that makes people stay.',
     items: ['Animation', '3D animation', 'AR', 'Mixed reality', 'Social content', 'Interactive experiences'],
+  },
+  {
+    index: '05',
+    title: 'UI/UX',
+    line: 'Websites and interfaces, designed and built.',
+    items: ['Website design & build', 'Interface design', 'Product UI', 'Front-end development', 'Design systems'],
   },
 ];
 
@@ -128,8 +143,10 @@ export const contact = {
 };
 
 export const nav = [
+  { label: 'Work', href: '#ai-workflow' },
   { label: 'Characters', href: '#dimension' },
   { label: 'Wild Child World', href: '#wild-child-world' },
-  { label: 'Work', href: '#st-christophers' },
+  { label: 'UI/UX', href: '#ui-ux' },
+  { label: 'Murals', href: '#st-christophers' },
   { label: 'About', href: '#about' },
 ];

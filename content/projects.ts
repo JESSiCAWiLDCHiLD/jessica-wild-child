@@ -316,3 +316,41 @@ export const wildChildWorld = {
     ],
   },
 };
+
+export const uiWork = {
+  id: 'ui-ux',
+  title: 'Catfooding',
+  kicker: 'UI/UX — website design & build',
+  standfirst:
+    'Design and front-end build for Catfooding — a pixel-art world for AI market agents. Brand, interface and site, end to end.',
+  href: 'https://www.catfooding.com',
+  award: 'BNB Hackathon winner — CoinMarketCap & Atlas track',
+  shots: {
+    desktop: { src: '/images/ui/catfooding-desktop.jpg', alt: 'Catfooding website on desktop: pixel-art cat in a night-time room, headline "Raise a cat. Let it hunt."' },
+    mobile: { src: '/images/ui/catfooding-mobile.jpg', alt: 'Catfooding website on mobile' },
+  },
+};
+
+export const aiWorkflow = {
+  id: 'ai-workflow',
+  kicker: 'Mushie',
+  title: 'AI creative workflow',
+  standfirst:
+    'Every character starts as my own drawing. Mushie was drawn and animated by hand first, then taken into 3D and full animated scenes with AI tools — directed, not generated from scratch.',
+  source: {
+    label: '01 — Drawn & animated by hand',
+    video: '/videos/mushie/original-animation.mp4',
+    poster: '/videos/mushie/original-animation-poster.jpg',
+  },
+  render: {
+    label: '02 — Generated in 3D',
+    src: '/images/world/mushie-guitar-3d.jpg',
+    alt: 'Mushie as a 3D character holding a flower-shaped guitar',
+  },
+  animationsLabel: '03 — Animated in its world',
+  animations: [
+    { video: '/videos/mushie/mushie-1.mp4', poster: '/videos/mushie/mushie-1-poster.jpg' },
+    { video: '/videos/mushie/mushie-2.mp4', poster: '/videos/mushie/mushie-2-poster.jpg' },
+    { video: '/videos/mushie/mushie-3.mp4', poster: '/videos/mushie/mushie-3-poster.jpg' },
+  ],
+};

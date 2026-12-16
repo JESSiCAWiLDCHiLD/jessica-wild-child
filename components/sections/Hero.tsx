@@ -1,110 +1,73 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ModelViewer } from '@/components/ui/ModelViewer';
-import { hero, site } from '@/content/site';
+import { hero } from '@/content/site';
 
 /**
- * The one orchestrated page-load moment on the site. The 3D mascot
- * drifts with the cursor; everything below is quiet by comparison.
- * Parallax is pointer-only and disabled for touch and for
- * reduced-motion users.
+ * Quiet, editorial opening: name, title, role. The interactive 3D
+ * mascot sits in its own column (drag to rotate) and never overlaps
+ * the type.
  */
 export function Hero() {
-  const ref = useRef<HTMLElement | null>(null);
-  const [pointer, setPointer] = useState({ x: 0, y: 0 });
   const [loaded, setLoaded] = useState(false);
-  const [interactive, setInteractive] = useState(false);
 
   useEffect(() => {
     setLoaded(true);
-    const fine = window.matchMedia('(pointer: fine)').matches;
-    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    setInteractive(fine && !still);
   }, []);
 
-  useEffect(() => {
-    if (!interactive) return;
-    const onMove = (e: PointerEvent) => {
-      const x = e.clientX / window.innerWidth - 0.5;
-      const y = e.clientY / window.innerHeight - 0.5;
-      setPointer({ x, y });
-    };
-    window.addEventListener('pointermove', onMove, { passive: true });
-    return () => window.removeEventListener('pointermove', onMove);
-  }, [interactive]);
-
-  const drift = (depth: number) => ({
-    transform: `translate3d(${pointer.x * depth}px, ${pointer.y * depth}px, 0)`,
-    transition: 'transform 700ms cubic-bezier(0.16, 1, 0.3, 1)',
+  const fade = (delay: number) => ({
+    opacity: loaded ? 1 : 0,
+    transform: loaded ? 'translateY(0)' : 'translateY(12px)',
+    transition: `opacity 1200ms ease ${delay}ms, transform 1200ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}ms`,
   });
 
   return (
     <section
       id="top"
-      ref={ref}
-      className="relative flex min-h-[100svh] flex-col justify-end overflow-hidden px-[var(--gutter)] pb-12 pt-32 lg:pl-[calc(var(--gutter)+var(--rail))]"
+      className="relative flex min-h-[100svh] items-center overflow-hidden px-[var(--gutter)] pb-16 pt-28 lg:pl-[calc(var(--gutter)+var(--rail))]"
     >
-      {/* The interactive 3D mascot — replaces the two drifting
-          cut-outs. Kept in the upper portion of the section, since the
-          text below is bottom-anchored (justify-end). The wrapper
-          layer is pointer-events-none (decorative, click-through) but
-          the model itself re-enables pointer events so drag-to-rotate
-          still works. */}
-      <div className="pointer-events-none absolute inset-0 -z-0" aria-hidden>
+      <div className="grid w-full grid-cols-1 items-center gap-10 md:grid-cols-12 md:gap-6">
+        {/* 3D mascot: own column on desktop, above the type on mobile */}
         <div
-          className="pointer-events-auto absolute right-[-8%] top-[2%] aspect-square w-[80vw] max-w-[800px] md:right-[-2%] md:top-[3%] md:w-[50vw]"
-          style={drift(22)}
+          className="relative order-first mx-auto aspect-square w-[78vw] max-w-[440px] md:order-last md:col-span-5 md:col-start-8 md:w-full md:max-w-none"
+          style={fade(300)}
         >
           <ModelViewer src={hero.model.src} alt={hero.model.alt} className="h-full w-full" />
         </div>
-      </div>
 
-      <div className="relative z-10">
-        <span
-          className="tag mb-8 block opacity-60 transition-opacity duration-1000"
-          style={{ opacity: loaded ? 0.6 : 0 }}
-        >
-          {site.name} — {site.role}
-        </span>
-
-        <h1 className="text-mega font-extrabold">
-          <span className="block overflow-hidden">
-            <span
-              className="block transition-transform duration-[1100ms] ease-world"
-              style={{ transform: loaded ? 'translateY(0)' : 'translateY(110%)' }}
-            >
-              {hero.line1}
+        <div className="relative z-10 md:col-span-7">
+          <h1>
+            <span className="block font-sans text-[0.8rem] uppercase tracking-[0.32em] md:text-[0.9rem]" style={fade(0)}>
+              {hero.name}
             </span>
-          </span>
-          <span className="block overflow-hidden">
-            <span
-              className="block transition-transform delay-150 duration-[1100ms] ease-world"
-              style={{ transform: loaded ? 'translateY(0)' : 'translateY(110%)' }}
-            >
-              {hero.line2}
+            <span className="mt-5 block whitespace-nowrap font-display text-mega" style={fade(120)}>
+              {hero.title}
             </span>
-          </span>
-        </h1>
+          </h1>
 
-        <div
-          className="mt-10 flex flex-col gap-8 transition-opacity delay-500 duration-1000 md:flex-row md:items-end md:justify-between"
-          style={{ opacity: loaded ? 1 : 0 }}
-        >
-          <p className="max-w-reading text-lead opacity-75">{hero.standfirst}</p>
-          <div className="flex shrink-0 flex-wrap items-center gap-3">
-            <a
-              href={hero.primaryCta.href}
-              className="bg-chalk px-6 py-3 text-sm font-medium text-ink transition-colors duration-300 hover:bg-magenta hover:text-chalk"
-            >
-              {hero.primaryCta.label}
-            </a>
-            <a
-              href={hero.secondaryCta.href}
-              className="border border-chalk/40 px-6 py-3 text-sm transition-colors duration-300 hover:border-cyan hover:text-cyan"
-            >
-              {hero.secondaryCta.label}
-            </a>
+          <p className="mt-4 text-sm uppercase tracking-[0.14em] opacity-60" style={fade(240)}>
+            {hero.role}
+          </p>
+
+          <span className="my-10 block h-px w-16 bg-accent/70" style={fade(360)} />
+
+          <div style={fade(480)}>
+            <p className="max-w-reading text-base leading-relaxed opacity-70 md:text-lg">{hero.standfirst}</p>
+            <div className="mt-10 flex flex-wrap items-center gap-3">
+              <a
+                href={hero.primaryCta.href}
+                className="bg-chalk px-6 py-3 text-xs uppercase tracking-[0.14em] text-ink transition-colors duration-300 hover:bg-accent"
+              >
+                {hero.primaryCta.label}
+              </a>
+              <a
+                href={hero.secondaryCta.href}
+                className="border border-chalk/30 px-6 py-3 text-xs uppercase tracking-[0.14em] transition-colors duration-300 hover:border-accent hover:text-accent"
+              >
+                {hero.secondaryCta.label}
+              </a>
+            </div>
           </div>
         </div>
       </div>

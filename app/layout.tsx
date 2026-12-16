@@ -7,7 +7,7 @@ const display = Bricolage_Grotesque({
   subsets: ['latin'],
   variable: '--font-display',
   display: 'swap',
-  weight: ['400', '600', '800'],
+  weight: ['400', '500', '600'],
 });
 
 const sans = Space_Grotesk({

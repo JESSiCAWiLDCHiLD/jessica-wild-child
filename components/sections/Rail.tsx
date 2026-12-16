@@ -4,12 +4,15 @@ import { useEffect, useState } from 'react';
 
 const marks = [
   { id: 'disciplines', label: 'What I create' },
+  { id: 'ai-workflow', label: 'AI workflow' },
   { id: 'dimension', label: 'Characters' },
+  { id: 'fox-character', label: 'Fox' },
   { id: 'expansion', label: 'One character' },
   { id: 'wild-child-world', label: 'Wild Child World' },
+  { id: 'hungry-hamsters', label: 'Hungry Hamsters' },
+  { id: 'ui-ux', label: 'UI/UX' },
   { id: 'st-christophers', label: "St Christopher's" },
   { id: 'geobitmine', label: 'GeoBitmine' },
-  { id: 'hungry-hamsters', label: 'Hungry Hamsters' },
   { id: 'process', label: 'Process' },
   { id: 'about', label: 'About' },
 ];
@@ -37,7 +40,15 @@ export function Rail() {
       { rootMargin: '-45% 0px -45% 0px', threshold: [0, 0.2, 1] },
     );
     sections.forEach((s) => io.observe(s));
-    return () => io.disconnect();
+    // Back at the top (hero isn't a mark): clear the stale label.
+    const onScroll = () => {
+      if (window.scrollY < window.innerHeight * 0.5) setActive(null);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      io.disconnect();
+      window.removeEventListener('scroll', onScroll);
+    };
   }, []);
 
   const index = marks.findIndex((m) => m.id === active);
