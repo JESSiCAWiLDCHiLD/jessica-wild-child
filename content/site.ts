@@ -24,6 +24,8 @@ export const hero = {
   role: 'multidisciplinary artist & creative director',
   standfirst:
     'Exploring the intersection of art, technology and AI.',
+  intro:
+    'Multidisciplinary creative director and designer with 7+ years of professional experience across digital art, 3D character design, motion, brand systems, web design, visual storytelling and large-scale commissioned artwork. A First Class Fine Art graduate with strong visual judgment, translating concepts into coherent creative systems across digital, physical and emerging media.',
   primaryCta: { label: 'Explore the world', href: '#disciplines' },
   secondaryCta: { label: 'Start a project', href: '#contact' },
   // The interactive 3D mascot — replaces the two drifting cut-outs

@@ -63,6 +63,7 @@ export function Hero() {
 
           <div style={fade(480)}>
             <p className="mx-auto max-w-reading text-base leading-relaxed opacity-70 md:text-lg">{hero.standfirst}</p>
+            <p className="mx-auto mt-5 max-w-[40rem] text-sm leading-relaxed opacity-55 md:text-[0.95rem]">{hero.intro}</p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <a
                 href={hero.primaryCta.href}
