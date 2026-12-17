@@ -147,13 +147,16 @@ export const about = {
 
 export const contact = {
   heading: 'Start a project',
-  standfirst:
-    'Schools, developers, hotels, malls, brands and the agencies who build for them. Tell me about the place and the people who will use it.',
+  standfirst: 'Brands, studios, agencies and spaces. Tell me what you’re building and who it’s for.',
   prompts: [
-    'A character family for a campus or development',
-    'Murals and environmental artwork at scale',
+    'Original characters, mascots and IP',
     '3D characters, animation and mixed reality',
-    'A visual world for a brand or campaign',
+    'AI creative production and workflows',
+    'Content creation for social, launches and campaigns',
+    'Website design, UI/UX and interactive prototypes',
+    'Visual worlds for a brand or campaign',
+    'Merch, collectibles and physical products',
+    'Murals and environmental artwork at scale',
   ],
   availability: 'Available for commissions, retainers and collaborations. Enquiries answered within two working days.',
 };
