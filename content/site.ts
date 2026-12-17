@@ -138,7 +138,7 @@ export const about = {
     'First Class BA (Hons) Fine Art, Loughborough University, 2019',
     'Outstanding Student Award, School of the Arts, English and Drama',
     'Exhibited in London, New York, Tokyo, Lisbon and Vietnam',
-    'Large-scale commissions for schools and companies',
+    'Large-scale commissions for brands and spaces',
     'Based in Thailand, working internationally',
   ],
   background:
